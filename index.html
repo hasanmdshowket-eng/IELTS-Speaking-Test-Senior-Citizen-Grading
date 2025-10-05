@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Speaking Test Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Lora', serif;
+            background-color: #f8f9fa; /* A soft, light gray background */
+        }
+        .brand-blue { color: #003366; }
+        .brand-blue-bg { background-color: #003366; }
+        .brand-accent { color: #007BFF; }
+        .brand-accent-bg { background-color: #007BFF; }
+        .text-dark { color: #343a40; }
+        
+        /* Custom styles for accordion and charts */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out, padding 0.5s ease;
+            padding: 0 1.5rem;
+        }
+        
+        .progress-circle {
+            transition: stroke-dashoffset 1s ease-out;
+        }
+
+        .bar {
+            transition: width 1s ease-in-out;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .tab-btn.active { 
+            border-color: #007BFF;
+            color: #007BFF;
+            background-color: #e7f3ff;
+        }
+    </style>
+</head>
+<body class="text-dark">
+
+    <div class="container mx-auto p-4 sm:p-6 md:p-8 max-w-5xl">
+        
+        <!-- Header Section -->
+        <header class="text-center mb-10 fade-in">
+            <h1 class="text-4xl md:text-5xl font-bold brand-blue mb-2">IELTS Speaking Test Report</h1>
+            <p class="text-lg text-gray-600">Official Performance Analysis</p>
+        </header>
+
+        <!-- Candidate Details & Overall Score -->
+        <section class="mb-12 p-6 bg-white rounded-2xl shadow-lg fade-in">
+            <div class="grid md:grid-cols-3 gap-6 items-center">
+                <!-- Candidate Info -->
+                <div class="md:col-span-2 space-y-3">
+                    <h2 class="text-2xl font-bold brand-blue border-b pb-2">Candidate Assessment</h2>
+                    <div class="grid grid-cols-2 gap-x-4 gap-y-2 text-md">
+                        <strong class="text-gray-700">Candidate:</strong><span>Bai Pu (Assumed)</span>
+                        <strong class="text-gray-700">Examiner:</strong><span>Mr. MD Showket Hasan</span>
+                        <strong class="text-gray-700">Date of Test:</strong><span>October 5, 2025</span>
+                        <strong class="text-gray-700">Test Center:</strong><span>IDP IELTS Virtual Testing</span>
+                    </div>
+                </div>
+                <!-- Overall Score Chart -->
+                <div class="flex flex-col items-center justify-center">
+                    <h3 class="text-xl font-semibold brand-blue mb-3">Overall Band Score</h3>
+                    <div class="relative w-40 h-40">
+                        <svg class="w-full h-full" viewBox="0 0 100 100">
+                            <!-- Background circle -->
+                            <circle class="text-gray-200" stroke-width="10" stroke="currentColor" fill="transparent" r="45" cx="50" cy="50" />
+                            <!-- Progress circle -->
+                            <circle class="progress-circle brand-accent-bg" stroke-width="10" stroke-dasharray="283" stroke-dashoffset="283" stroke-linecap="round" stroke="currentColor" fill="transparent" r="45" cx="50" cy="50" style="transform: rotate(-90deg); transform-origin: 50% 50%;" data-score="5.5"></circle>
+                            <!-- Text -->
+                            <text x="50" y="50" font-family="sans-serif" font-size="24" text-anchor="middle" alignment-baseline="middle" class="font-bold brand-blue">5.5</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Band Score Breakdown -->
+        <section class="mb-12 fade-in">
+            <h2 class="text-3xl font-bold brand-blue text-center mb-6">Performance Breakdown by Criterion</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Fluency and Coherence -->
+                <div class="bg-white p-6 rounded-2xl shadow-md border-l-4 border-blue-500">
+                    <div class="flex items-center mb-3">
+                        <i data-lucide="zap" class="w-8 h-8 text-blue-500 mr-3"></i>
+                        <h3 class="text-xl font-bold text-dark">Fluency and Coherence</h3>
+                    </div>
+                    <div class="flex items-baseline mb-2">
+                        <span class="text-3xl font-bold brand-accent mr-2">5.0</span>
+                        <span class="text-gray-500">/ 9.0</span>
+                    </div>
+                    <p class="text-gray-600">Speaks at length but with frequent hesitation and self-correction. The pace is often slow, and the use of cohesive devices is sometimes repetitive.</p>
+                </div>
+                <!-- Lexical Resource -->
+                <div class="bg-white p-6 rounded-2xl shadow-md border-l-4 border-green-500">
+                    <div class="flex items-center mb-3">
+                        <i data-lucide="book-open" class="w-8 h-8 text-green-500 mr-3"></i>
+                        <h3 class="text-xl font-bold text-dark">Lexical Resource</h3>
+                    </div>
+                    <div class="flex items-baseline mb-2">
+                        <span class="text-3xl font-bold text-green-600 mr-2">5.0</span>
+                        <span class="text-gray-500">/ 9.0</span>
+                    </div>
+                    <p class="text-gray-600">Uses a limited vocabulary range. Manages to talk on topics but with noticeable errors in word choice and difficulty in paraphrasing.</p>
+                </div>
+                <!-- Grammatical Range and Accuracy -->
+                <div class="bg-white p-6 rounded-2xl shadow-md border-l-4 border-purple-500">
+                    <div class="flex items-center mb-3">
+                        <i data-lucide="puzzle" class="w-8 h-8 text-purple-500 mr-3"></i>
+                        <h3 class="text-xl font-bold text-dark">Grammatical Range & Accuracy</h3>
+                    </div>
+                    <div class="flex items-baseline mb-2">
+                        <span class="text-3xl font-bold text-purple-600 mr-2">5.0</span>
+                        <span class="text-gray-500">/ 9.0</span>
+                    </div>
+                    <p class="text-gray-600">Relies on basic sentence structures. Frequent errors in complex sentences can cause some confusion for the listener.</p>
+                </div>
+                <!-- Pronunciation -->
+                <div class="bg-white p-6 rounded-2xl shadow-md border-l-4 border-orange-500">
+                    <div class="flex items-center mb-3">
+                        <i data-lucide="mic" class="w-8 h-8 text-orange-500 mr-3"></i>
+                        <h3 class="text-xl font-bold text-dark">Pronunciation</h3>
+                    </div>
+                    <div class="flex items-baseline mb-2">
+                        <span class="text-3xl font-bold text-orange-600 mr-2">6.0</span>
+                        <span class="text-gray-500">/ 9.0</span>
+                    </div>
+                    <p class="text-gray-600">Generally clear and can be understood. However, limited use of intonation and stress makes speech sound somewhat monotonous.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Critical Review Section with Tabs -->
+        <section class="mb-12 fade-in">
+            <h2 class="text-3xl font-bold brand-blue text-center mb-6">Critical Review & Development Plan</h2>
+             <div class="bg-white p-6 rounded-2xl shadow-lg">
+                <div class="flex border-b mb-6">
+                    <button class="tab-btn py-2 px-6 font-semibold text-gray-600 border-b-2 border-transparent transition active" onclick="openTab(event, 'strengths')">Strengths</button>
+                    <button class="tab-btn py-2 px-6 font-semibold text-gray-600 border-b-2 border-transparent transition" onclick="openTab(event, 'weaknesses')">Areas for Improvement</button>
+                </div>
+
+                <!-- Strengths Content -->
+                <div id="strengths" class="tab-content active">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-green-500 mr-3 mt-1 flex-shrink-0"></i><span><strong>Willingness to Communicate:</strong> Makes a genuine effort to answer all questions fully.</span></li>
+                            <li class="flex items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-green-500 mr-3 mt-1 flex-shrink-0"></i><span><strong>Good Comprehension:</strong> Clearly understands all questions from the examiner.</span></li>
+                            <li class="flex items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-green-500 mr-3 mt-1 flex-shrink-0"></i><span><strong>Clear Pronunciation:</strong> Individual words are pronounced clearly, making speech intelligible.</span></li>
+                            <li class="flex items-start"><i data-lucide="check-circle-2" class="w-5 h-5 text-green-500 mr-3 mt-1 flex-shrink-0"></i><span><strong>Relevant Ideas:</strong> Provides on-topic and thoughtful content in answers.</span></li>
+                        </ul>
+                        <div class="p-4 bg-slate-50 rounded-lg">
+                            <h4 class="font-bold mb-3 text-center">Performance Balance</h4>
+                            <div class="space-y-2">
+                                <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                    <div class="bg-green-500 h-2.5 rounded-full bar" style="width: 0%" data-width="75%"></div>
+                                </div>
+                                <p class="text-xs text-center text-gray-600">Positive Attitude & Comprehension</p>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                    <div class="bg-orange-500 h-2.5 rounded-full bar" style="width: 0%" data-width="55%"></div>
+                                </div>
+                                <p class="text-xs text-center text-gray-600">Technical Execution (Grammar/Fluency)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weaknesses Content -->
+                <div id="weaknesses" class="tab-content">
+                    <div class="space-y-4">
+                        <div class="p-4 border border-red-200 bg-red-50 rounded-lg">
+                           <h4 class="font-bold text-red-700 mb-1">Fluency and Pacing</h4>
+                           <p class="text-gray-700">Frequent pauses and hesitations disrupt the natural flow of speech. <br><strong>Recommendation:</strong> Practice timed speaking on various topics to build automaticity and reduce thinking time. Record and review to pinpoint hesitation patterns.</p>
+                        </div>
+                        <div class="p-4 border border-yellow-200 bg-yellow-50 rounded-lg">
+                           <h4 class="font-bold text-yellow-700 mb-1">Limited Vocabulary</h4>
+                           <p class="text-gray-700">Vocabulary is often repetitive and basic. Lacks synonyms and less common lexical items. <br><strong>Recommendation:</strong> Create topic-specific vocabulary lists (e.g., for topics like 'environment', 'technology'). Practice using new words in sentences immediately.</p>
+                        </div>
+                        <div class="p-4 border border-red-200 bg-red-50 rounded-lg">
+                           <h4 class="font-bold text-red-700 mb-1">Grammatical Accuracy</h4>
+                           <p class="text-gray-700">Persistent errors with articles (a/an/the), subject-verb agreement, and prepositions. <br><strong>Recommendation:</strong> Focus on one grammar point at a time. Review basic rules and complete targeted exercises, then apply them consciously in speaking.</p>
+                        </div>
+                         <div class="p-4 border border-yellow-200 bg-yellow-50 rounded-lg">
+                           <h4 class="font-bold text-yellow-700 mb-1">Underdeveloped Answers</h4>
+                           <p class="text-gray-700">Answers are often too short and lack sufficient detail, reasons, or examples. <br><strong>Recommendation:</strong> Use the "Answer, Reason, Example" (A.R.E.) structure to extend responses naturally and add depth.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample Answers Section -->
+        <section class="fade-in">
+            <h2 class="text-3xl font-bold brand-blue text-center mb-6">Path to Band 7.5+: Model Answers</h2>
+            <div class="space-y-2">
+                <!-- Part 1 Accordion -->
+                <div class="bg-white rounded-lg shadow-md">
+                    <button class="accordion-btn w-full flex justify-between items-center text-left p-4 font-bold text-lg brand-blue">
+                        <span>Part 1: Introduction and Interview</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 transition-transform"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="py-4 space-y-4">
+                            <div>
+                                <p class="font-semibold">Q: Do you prefer spending time indoors or outdoors? Why?</p>
+                                <p class="text-gray-700 pl-4 border-l-2 border-gray-200 mt-1">"That really depends on the circumstances, but I’d say I have a strong preference for the outdoors. While I certainly enjoy a quiet day indoors with a good book... I feel most energized when I'm outside. Being surrounded by nature has a wonderfully restorative effect on me..."</p>
+                            </div>
+                            <div>
+                                <p class="font-semibold">Q: How often do you use technology in your daily life?</p>
+                                <p class="text-gray-700 pl-4 border-l-2 border-gray-200 mt-1">"Constantly, I'm afraid! It's completely integrated into my life. From the moment I wake up, I use my smartphone... For my studies, my laptop is indispensable for research... these technologies are incredibly powerful tools for communication, productivity, and entertainment."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Part 2 Accordion -->
+                <div class="bg-white rounded-lg shadow-md">
+                    <button class="accordion-btn w-full flex justify-between items-center text-left p-4 font-bold text-lg brand-blue">
+                        <span>Part 2: Individual Long Turn (Cue Card)</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 transition-transform"></i>
+                    </button>
+                    <div class="accordion-content">
+                         <div class="py-4 space-y-2">
+                            <p class="font-semibold">Describe the role of senior citizens in your country.</p>
+                            <p class="text-gray-700 pl-4 border-l-2 border-gray-200 mt-1">"In my country, Thailand, senior citizens play a multifaceted and deeply respected role... I’d like to talk about my own grandmother as a prime example... she is the veritable matriarch... a wellspring of wisdom that you simply can't find in a book... On a broader societal level, the contributions of the elderly are immense... they are our living connection to the past... they are our anchors, reminding us of who we are and where we come from."</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Part 3 Accordion -->
+                <div class="bg-white rounded-lg shadow-md">
+                    <button class="accordion-btn w-full flex justify-between items-center text-left p-4 font-bold text-lg brand-blue">
+                        <span>Part 3: Two-Way Discussion</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 transition-transform"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="py-4 space-y-4">
+                             <div>
+                                <p class="font-semibold">Q: What challenges does an aging population create for governments and families?</p>
+                                <p class="text-gray-700 pl-4 border-l-2 border-gray-200 mt-1">"An aging population presents substantial challenges. For governments, the primary concern is economic strain... a smaller working-age population results in a shrinking tax base... For families, the challenges are more personal. There's often a 'sandwich generation' – adults who are simultaneously caring for their aging parents and their own young children..."</p>
+                            </div>
+                             <div>
+                                <p class="font-semibold">Q: In the future, do you think the role of senior citizens will become more or less important?</p>
+                                <p class="text-gray-700 pl-4 border-l-2 border-gray-200 mt-1">"I firmly believe their role will become even more important... In an increasingly digital and fast-paced world, the wisdom, emotional intelligence, and historical perspective that seniors offer will become an invaluable counterbalance... society will increasingly recognize them as a vital resource of knowledge, experience, and stability."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        // Accordion functionality
+        const accordionBtns = document.querySelectorAll('.accordion-btn');
+        accordionBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.classList.toggle('active');
+                const content = this.nextElementSibling;
+                const icon = this.querySelector('svg'); // FIX: Changed selector from 'i' to 'svg'
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    content.style.padding = '0 1.5rem';
+                    if (icon) { // ADDED: Null check for robustness
+                        icon.style.transform = 'rotate(0deg)';
+                    }
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    content.style.padding = '0 1.5rem 1rem';
+                    if (icon) { // ADDED: Null check for robustness
+                        icon.style.transform = 'rotate(180deg)';
+                    }
+                }
+            });
+        });
+
+        // Tab functionality
+        function openTab(event, tabId) {
+            const tabContents = document.querySelectorAll('.tab-content');
+            tabContents.forEach(content => content.classList.remove('active'));
+            
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            tabButtons.forEach(btn => btn.classList.remove('active'));
+            
+            document.getElementById(tabId).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+
+        // Intersection Observer for animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+
+                    // Animate progress circle
+                    const circle = entry.target.querySelector('.progress-circle');
+                    if (circle) {
+                        const score = circle.dataset.score;
+                        const radius = circle.r.baseVal.value;
+                        const circumference = 2 * Math.PI * radius;
+                        const offset = circumference - (score / 9) * circumference;
+                        circle.style.strokeDashoffset = offset;
+                    }
+                    
+                    // Animate bars
+                    const bars = entry.target.querySelectorAll('.bar');
+                    bars.forEach(bar => {
+                        bar.style.width = bar.dataset.width;
+                    });
+
+                    // We can unobserve after animation if we only want it to happen once
+                    // observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        // Observe all elements with the 'fade-in' class
+        const fadeElements = document.querySelectorAll('.fade-in');
+        fadeElements.forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
+
